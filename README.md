@@ -1,6 +1,6 @@
 # ciao-mondo
 
-Questo è un picolo progetto di esempio, creato per imparare il flusso di una Pull Request con Git e GitHub.
+Questo è un piccolo progetto di esempio, creato per imparare il flusso di una Pull Request con Git e GitHub.
 
 ## Funzionalità
 
